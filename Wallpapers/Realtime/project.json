@@ -1,0 +1,70 @@
+{
+  "title": "月球 · 星尘",
+  "description": "4K 实时月球自转与实时星点。月面数据来自 NASA’s Scientific Visualization Studio、LRO、LROC 和 LOLA 团队（Ernie Wright，CGI Moon Kit）。https://svs.gsfc.nasa.gov/4720/",
+  "contentrating": "Everyone",
+  "type": "web",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "version": 0,
+  "tags": [
+    "Nature",
+    "Space"
+  ],
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "背景色",
+        "type": "color",
+        "value": "0 0 0"
+      },
+      "rotation": {
+        "order": 1,
+        "index": 1,
+        "text": "月球自转速度（%）",
+        "type": "slider",
+        "value": 25,
+        "min": 1,
+        "max": 200,
+        "step": 1
+      },
+      "stars": {
+        "order": 2,
+        "index": 2,
+        "text": "星点密度（%）",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 300,
+        "step": 5
+      },
+      "drift": {
+        "order": 3,
+        "index": 3,
+        "text": "星点速度（%）",
+        "type": "slider",
+        "value": 10,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      },
+      "react": {
+        "order": 4,
+        "index": 4,
+        "text": "星点随低音增多",
+        "type": "bool",
+        "value": false
+      },
+      "brightness": {
+        "index": 5,
+        "order": 5,
+        "text": "星点亮度（%）",
+        "type": "slider",
+        "min": 20,
+        "max": 180,
+        "value": 100,
+        "step": 5
+      }
+    }
+  }
+}

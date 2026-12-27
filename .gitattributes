@@ -1,0 +1,5 @@
+*.bin binary
+*.icns binary
+*.jpg binary
+*.mp4 binary
+/Wallpapers/Realtime/*Map.js binary
